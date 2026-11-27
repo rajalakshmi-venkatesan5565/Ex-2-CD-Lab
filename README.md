@@ -33,5 +33,7 @@
 
 # INPUT
 # OUTPUT
+<img width="1465" height="742" alt="image" src="https://github.com/user-attachments/assets/ec00f38c-2c07-4acd-8108-2cc25739a185" />
+
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
